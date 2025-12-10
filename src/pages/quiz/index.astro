@@ -1,0 +1,16 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import LaborLawQuiz from './_components/LaborLawQuiz.tsx';
+---
+
+<Layout title="تحدي نظام العمل السعودي | Saudi Labor Law Quiz">
+    <section class="py-8 sm:py-16">
+        <div class="mb-8 text-center sm:mb-12">
+            <h1 class="mb-4">تحدي نظام العمل</h1>
+            <p class="max-w-2xl mx-auto text-lg text-gray-300">
+                اختبر معرفتك بحقوقك وواجباتك كموظف في القطاع الخاص السعودي
+            </p>
+        </div>
+        <LaborLawQuiz client:load />
+    </section>
+</Layout>
