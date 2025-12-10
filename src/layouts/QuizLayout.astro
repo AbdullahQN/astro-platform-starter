@@ -1,7 +1,5 @@
 ---
-import '../../src/styles/globals.css';
-import '@fontsource-variable/inter/wght.css';
-import interWoff2 from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import '../styles/globals.css';
 
 interface Props {
     title: string;
@@ -18,13 +16,14 @@ const { title } = Astro.props;
         <meta name="viewport" content="width=device-width" />
         <meta name="generator" content={Astro.generator} />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="preload" as="font" type="font/woff2" href={interWoff2} crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+        <style>
+            .font-tajawal {
+                font-family: 'Tajawal', sans-serif;
+            }
+        </style>
     </head>
-    <body class="antialiased text-white bg-complementary">
-        <div class="flex flex-col items-center justify-center min-h-screen px-4 py-8 bg-noise sm:px-6">
-            <main class="w-full max-w-2xl">
-                <slot />
-            </main>
-        </div>
+    <body class="antialiased font-tajawal">
+        <slot />
     </body>
 </html>
